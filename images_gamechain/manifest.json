@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Braizou",
+    "rarity": "common",
+    "value": 10,
+    "image": "common/braizou.jpg"
+  },
+  {
+    "name": "Mousselin",
+    "rarity": "common",
+    "value": 10,
+    "image": "common/mousselin.jpg"
+  },
+  {
+    "name": "Rocaille",
+    "rarity": "common",
+    "value": 10,
+    "image": "common/rocaille.jpg"
+  },
+  {
+    "name": "Voltiko",
+    "rarity": "common",
+    "value": 10,
+    "image": "common/voltiko.jpg"
+  },
+  {
+    "name": "Florinelle",
+    "rarity": "common",
+    "value": 10,
+    "image": "common/florinelle.jpg"
+  },
+  {
+    "name": "Aquaryx",
+    "rarity": "rare",
+    "value": 30,
+    "image": "rare/aquaryx.jpg"
+  },
+  {
+    "name": "Ombreloup",
+    "rarity": "rare",
+    "value": 30,
+    "image": "rare/ombreloup.jpg"
+  },
+  {
+    "name": "Pyrolynx",
+    "rarity": "rare",
+    "value": 30,
+    "image": "rare/pyrolynx.jpg"
+  },
+  {
+    "name": "Aérogriffe",
+    "rarity": "rare",
+    "value": 30,
+    "image": "rare/aerogriffe.jpg"
+  },
+  {
+    "name": "Cristalune",
+    "rarity": "rare",
+    "value": 30,
+    "image": "rare/cristalune.jpg"
+  },
+  {
+    "name": "Dracorage",
+    "rarity": "epic",
+    "value": 50,
+    "image": "epic/dracorage.jpg"
+  },
+  {
+    "name": "Sylvafée",
+    "rarity": "epic",
+    "value": 50,
+    "image": "epic/sylvafee.jpg"
+  },
+  {
+    "name": "Magnéthor",
+    "rarity": "epic",
+    "value": 50,
+    "image": "epic/magnethor.jpg"
+  },
+  {
+    "name": "Noctéon",
+    "rarity": "epic",
+    "value": 50,
+    "image": "epic/nocteon.jpg"
+  },
+  {
+    "name": "Solaryon",
+    "rarity": "legendary",
+    "value": 100,
+    "image": "legendary/solaryon.jpg"
+  },
+  {
+    "name": "Abysséa",
+    "rarity": "legendary",
+    "value": 100,
+    "image": "legendary/abyssea.jpg"
+  },
+  {
+    "name": "Chronoflamme",
+    "rarity": "legendary",
+    "value": 100,
+    "image": "legendary/chronoflamme.jpg"
+  }
+]

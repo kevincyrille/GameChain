@@ -1,0 +1,155 @@
+[
+  {
+    "name": "Braizou",
+    "rarity": "common",
+    "rarityId": 0,
+    "value": 10,
+    "imageCID": "bafybeibauzipz7lbqgtdkktiv4i7mxquwdfrd5xx2goquskusm2z5aogua",
+    "metadataCID": "bafkreigbjfplghdaikumiguriyse2l74rjq6chllsnvku52s5pi2mztguq",
+    "metadataURI": "ipfs://bafkreigbjfplghdaikumiguriyse2l74rjq6chllsnvku52s5pi2mztguq"
+  },
+  {
+    "name": "Mousselin",
+    "rarity": "common",
+    "rarityId": 0,
+    "value": 10,
+    "imageCID": "bafybeidkx3koblx3hix6doo6jb7efn4jd4iugnu2z4lfaqqgqhievadeo4",
+    "metadataCID": "bafkreihqgctmgfehzxd4biiod5fuwesxvvuiaqooyyfnbb76lg733icaiq",
+    "metadataURI": "ipfs://bafkreihqgctmgfehzxd4biiod5fuwesxvvuiaqooyyfnbb76lg733icaiq"
+  },
+  {
+    "name": "Rocaille",
+    "rarity": "common",
+    "rarityId": 0,
+    "value": 10,
+    "imageCID": "bafybeihgdmovp3i3ubus26acassllhq42otqhdfc52c3ft5ck26vy2lsw4",
+    "metadataCID": "bafkreicg2br6r4jdp6vl7qr5t4sau7ghjp5zrwb2t74jaxhe6k2f5yuc2i",
+    "metadataURI": "ipfs://bafkreicg2br6r4jdp6vl7qr5t4sau7ghjp5zrwb2t74jaxhe6k2f5yuc2i"
+  },
+  {
+    "name": "Voltiko",
+    "rarity": "common",
+    "rarityId": 0,
+    "value": 10,
+    "imageCID": "bafybeib4mkyhvaoz54uf2v2y66yud3bt3zxbtusgciau6fnvis3cgra2z4",
+    "metadataCID": "bafkreie2u4jk7wovjkd4k5kgy7twh3hqnyyxytrpcosvbelatexe5fgqxa",
+    "metadataURI": "ipfs://bafkreie2u4jk7wovjkd4k5kgy7twh3hqnyyxytrpcosvbelatexe5fgqxa"
+  },
+  {
+    "name": "Florinelle",
+    "rarity": "common",
+    "rarityId": 0,
+    "value": 10,
+    "imageCID": "bafybeif7zz7dnqjbvxecucncgk7pzworlse73tcgynn4zpwm2u3b6pzfh4",
+    "metadataCID": "bafkreidhws4ptdxuaombjt6jawwwm767wyismoradkar2mge4iala4fj5e",
+    "metadataURI": "ipfs://bafkreidhws4ptdxuaombjt6jawwwm767wyismoradkar2mge4iala4fj5e"
+  },
+  {
+    "name": "Aquaryx",
+    "rarity": "rare",
+    "rarityId": 1,
+    "value": 30,
+    "imageCID": "bafybeiejc2igewmegogny3l7auztgda3pbupp34ldg2j52gfeig4nqxyvq",
+    "metadataCID": "bafkreiet7msrl3hluwfrvcgjl2bxzwbwannptiknwm36whs5jggne74cru",
+    "metadataURI": "ipfs://bafkreiet7msrl3hluwfrvcgjl2bxzwbwannptiknwm36whs5jggne74cru"
+  },
+  {
+    "name": "Ombreloup",
+    "rarity": "rare",
+    "rarityId": 1,
+    "value": 30,
+    "imageCID": "bafybeibcnoljvhv6chlpn3c3clb6wjtgwtkow3vou4zhut25aq7lbidl5q",
+    "metadataCID": "bafkreiawrrduvulrz72fgbbbooyvz42mejeq6wxxala3onyjbkp6adg7km",
+    "metadataURI": "ipfs://bafkreiawrrduvulrz72fgbbbooyvz42mejeq6wxxala3onyjbkp6adg7km"
+  },
+  {
+    "name": "Pyrolynx",
+    "rarity": "rare",
+    "rarityId": 1,
+    "value": 30,
+    "imageCID": "bafybeihbfwvij7an7cshptzqymh45jymctue3bkipmn4d2hylnunbwdz6i",
+    "metadataCID": "bafkreiak76z3mjvlv63vv65xz3jt6i6u2y4deaadaa5zhyqlqpouvyy3am",
+    "metadataURI": "ipfs://bafkreiak76z3mjvlv63vv65xz3jt6i6u2y4deaadaa5zhyqlqpouvyy3am"
+  },
+  {
+    "name": "Aérogriffe",
+    "rarity": "rare",
+    "rarityId": 1,
+    "value": 30,
+    "imageCID": "bafybeielqvlttoj7wxgxem47g4obpqj2zocbtdai234tezsegiklcxr6ky",
+    "metadataCID": "bafkreigx4sn7fxavz6dospyyzigwnbvmp7rtxhyj5yrxjp47y7wnt7qlmq",
+    "metadataURI": "ipfs://bafkreigx4sn7fxavz6dospyyzigwnbvmp7rtxhyj5yrxjp47y7wnt7qlmq"
+  },
+  {
+    "name": "Cristalune",
+    "rarity": "rare",
+    "rarityId": 1,
+    "value": 30,
+    "imageCID": "bafybeidkfqvbwtxtma7lovayqfiijfhjnk7asmk2xyrpd5gvshdmc47z3q",
+    "metadataCID": "bafkreieorsphgidz7uecuratphxscfd4csvju2pktqim626ulvvlnzmemi",
+    "metadataURI": "ipfs://bafkreieorsphgidz7uecuratphxscfd4csvju2pktqim626ulvvlnzmemi"
+  },
+  {
+    "name": "Dracorage",
+    "rarity": "epic",
+    "rarityId": 2,
+    "value": 50,
+    "imageCID": "bafybeic67lz5xiugtysrgvb4fsjkvnc7n24rx77x2baovbuz2fjix5l2u4",
+    "metadataCID": "bafkreifp4jqy5w4m5n3fnrk3yi55jtw3qp3stqbtxdsckagibrry54q66u",
+    "metadataURI": "ipfs://bafkreifp4jqy5w4m5n3fnrk3yi55jtw3qp3stqbtxdsckagibrry54q66u"
+  },
+  {
+    "name": "Sylvafée",
+    "rarity": "epic",
+    "rarityId": 2,
+    "value": 50,
+    "imageCID": "bafybeigcne76f24flosxpt7436eylmdzvehynw3ph7ji26hfvijywzqisy",
+    "metadataCID": "bafkreiebkromsw4kycurq55hy2taetfv2v5byfl4am3axpvmr5mgq4dbdi",
+    "metadataURI": "ipfs://bafkreiebkromsw4kycurq55hy2taetfv2v5byfl4am3axpvmr5mgq4dbdi"
+  },
+  {
+    "name": "Magnéthor",
+    "rarity": "epic",
+    "rarityId": 2,
+    "value": 50,
+    "imageCID": "bafybeih57m7isabnwh7w35eoc65nyfjjvq5xmdr7p6y6bqmqp5aeomoxg4",
+    "metadataCID": "bafkreice5gdh3kfx2wtx3xukh22gkzp377cwj7l67dzxxfgne34fz5nn2i",
+    "metadataURI": "ipfs://bafkreice5gdh3kfx2wtx3xukh22gkzp377cwj7l67dzxxfgne34fz5nn2i"
+  },
+  {
+    "name": "Noctéon",
+    "rarity": "epic",
+    "rarityId": 2,
+    "value": 50,
+    "imageCID": "bafybeifvdoxw4upvgbduyt2vttpm7pqeatn7a35zkfso23fmqz2oy2chiu",
+    "metadataCID": "bafkreiaxhgdu2hapftgnixdkwddapsihhnbfgbmfkn4vhjbzo7e6ffl2g4",
+    "metadataURI": "ipfs://bafkreiaxhgdu2hapftgnixdkwddapsihhnbfgbmfkn4vhjbzo7e6ffl2g4"
+  },
+  {
+    "name": "Solaryon",
+    "rarity": "legendary",
+    "rarityId": 3,
+    "value": 100,
+    "imageCID": "bafybeibhruvpn2o6kowj6xm7mare4fbe4djgf2slhbdthiqo2sawbhrega",
+    "metadataCID": "bafkreieecnseroni7qn44jtp32eekbdmcljyqiskodxj6d2ykwwgp6conq",
+    "metadataURI": "ipfs://bafkreieecnseroni7qn44jtp32eekbdmcljyqiskodxj6d2ykwwgp6conq"
+  },
+  {
+    "name": "Abysséa",
+    "rarity": "legendary",
+    "rarityId": 3,
+    "value": 100,
+    "imageCID": "bafybeif6td5q4ok5l4ggck6w66d53xoor6jomme3o5oxzm4cxfpskxetga",
+    "metadataCID": "bafkreiccexwh6oiwbkyapodhoslfi6f6otefdcpydrh7ysuf6kdhyp7wpu",
+    "metadataURI": "ipfs://bafkreiccexwh6oiwbkyapodhoslfi6f6otefdcpydrh7ysuf6kdhyp7wpu"
+  },
+  {
+    "name": "Chronoflamme",
+    "rarity": "legendary",
+    "rarityId": 3,
+    "value": 100,
+    "imageCID": "bafybeibcyawnxloftg6n7rkd4jnkx4iwb4iz6c3jjn7a4tub55sdf2wdgu",
+    "metadataCID": "bafkreie3ze5x64ppwb26c5yekrfzyvyhdyx3hgakfbifxtyq3i3wpw2u7q",
+    "metadataURI": "ipfs://bafkreie3ze5x64ppwb26c5yekrfzyvyhdyx3hgakfbifxtyq3i3wpw2u7q"
+  }
+]
